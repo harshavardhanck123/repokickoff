@@ -40,6 +40,7 @@ Show the target folder and the full file tree. Wait for approval before writing 
 - Use the stack's official scaffolding tool for application code.
 - Never overwrite an existing file without asking.
 - Never write secrets. Put variable names in `.env.example`.
+- If the target is not already in a Git repository, initialize it with `git init --initial-branch=main`. If the user requested a different initial branch, pass that branch instead. Leave existing repositories and their branches alone.
 
 ## 5. Verify and hand over
 
